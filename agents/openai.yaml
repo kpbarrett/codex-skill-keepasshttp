@@ -1,0 +1,4 @@
+interface:
+  display_name: "KeePassHTTP Secrets"
+  short_description: "Read secrets via local KeePassHTTP with minimal exposure"
+  default_prompt: "Use $keepasshttp-secrets to read only the requested secret field from the local KeePassHTTP instance, and never echo decrypted payloads or any other secret values unless explicitly requested."
